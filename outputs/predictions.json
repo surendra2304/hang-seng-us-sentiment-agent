@@ -1,0 +1,102 @@
+{
+  "0700.HK": {
+    "base_date": "2026-12-17",
+    "base_close": 342.0,
+    "predicted_next_close": 342.0974,
+    "predicted_return_pct": 0.028,
+    "drift_5d_pct": -0.423,
+    "daily_volatility_pct": 1.584,
+    "sentiment_tilt_pct": 0.24,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "9988.HK": {
+    "base_date": "2026-12-17",
+    "base_close": 82.0,
+    "predicted_next_close": 81.7077,
+    "predicted_return_pct": -0.356,
+    "drift_5d_pct": -0.78,
+    "daily_volatility_pct": 2.142,
+    "sentiment_tilt_pct": 0.034,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "3690.HK": {
+    "base_date": "2026-12-17",
+    "base_close": 68.05,
+    "predicted_next_close": 68.0956,
+    "predicted_return_pct": 0.067,
+    "drift_5d_pct": 0.134,
+    "daily_volatility_pct": 3.148,
+    "sentiment_tilt_pct": 0.0,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "1299.HK": {
+    "base_date": "2026-12-17",
+    "base_close": 69.3,
+    "predicted_next_close": 68.8187,
+    "predicted_return_pct": -0.695,
+    "drift_5d_pct": -1.389,
+    "daily_volatility_pct": 1.509,
+    "sentiment_tilt_pct": 0.0,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "0005.HK": {
+    "base_date": "2026-12-17",
+    "base_close": 117.2,
+    "predicted_next_close": 116.1892,
+    "predicted_return_pct": -0.862,
+    "drift_5d_pct": -1.725,
+    "daily_volatility_pct": 1.36,
+    "sentiment_tilt_pct": 0.0,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "AAPL": {
+    "base_date": "2026-12-16",
+    "base_close": 326.57,
+    "predicted_next_close": 324.2868,
+    "predicted_return_pct": -0.699,
+    "drift_5d_pct": -1.499,
+    "daily_volatility_pct": 1.239,
+    "sentiment_tilt_pct": 0.05,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "NVDA": {
+    "base_date": "2026-12-16",
+    "base_close": 123.28,
+    "predicted_next_close": 123.3159,
+    "predicted_return_pct": 0.029,
+    "drift_5d_pct": -1.423,
+    "daily_volatility_pct": 8.45,
+    "sentiment_tilt_pct": 0.741,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "TSLA": {
+    "base_date": "2026-12-16",
+    "base_close": 363.56,
+    "predicted_next_close": 365.9732,
+    "predicted_return_pct": 0.664,
+    "drift_5d_pct": 0.832,
+    "daily_volatility_pct": 4.458,
+    "sentiment_tilt_pct": 0.248,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "MSFT": {
+    "base_date": "2026-12-16",
+    "base_close": 422.29,
+    "predicted_next_close": 419.3106,
+    "predicted_return_pct": -0.706,
+    "drift_5d_pct": -1.596,
+    "daily_volatility_pct": 2.038,
+    "sentiment_tilt_pct": 0.093,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  },
+  "AMZN": {
+    "base_date": "2026-12-16",
+    "base_close": 250.29,
+    "predicted_next_close": 249.8854,
+    "predicted_return_pct": -0.162,
+    "drift_5d_pct": -0.561,
+    "daily_volatility_pct": 2.338,
+    "sentiment_tilt_pct": 0.119,
+    "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+  }
+}

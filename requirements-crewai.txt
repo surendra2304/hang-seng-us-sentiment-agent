@@ -1,0 +1,2 @@
+# Optional: real CrewAI crew execution (needs an LLM key too)
+crewai>=0.80

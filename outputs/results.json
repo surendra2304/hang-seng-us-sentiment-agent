@@ -1,0 +1,691 @@
+{
+  "generated_at_utc": "2026-12-17T14:24:53Z",
+  "rows": [
+    {
+      "ticker": "0700.HK",
+      "name": "Tencent Holdings",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 342.0,
+      "last_bar_date": "2026-12-17",
+      "mentions": 8,
+      "sentiment_score": 0.6058,
+      "direction": "bullish",
+      "bullish": 6,
+      "bearish": 0,
+      "neutral": 2,
+      "position": "flat (signals disagree or neutral)",
+      "support": 340.0,
+      "resistance": 343.4,
+      "prediction": {
+        "base_date": "2026-12-17",
+        "base_close": 342.0,
+        "predicted_next_close": 342.0974,
+        "predicted_return_pct": 0.028,
+        "drift_5d_pct": -0.423,
+        "daily_volatility_pct": 1.584,
+        "sentiment_tilt_pct": 0.24,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "0700.HK",
+          "source": "google_news_rss",
+          "title": "Can Tencent Holdings (SEHK:700) Justify Its Price On Future Cash Flow? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3VxOWJfd1I3TE42VWhDNnp2czlDUXhWRnJJNFFLR1ZBNTJpblhfT0lvakpWUVZDSWNTMGc0WGlZNVpfSVdESVl6UWszT1RDVHVvNFBfUWxiVWZ6amtUUFRSc3JBQjZSVGN1NXlhMFprNGFTbkNVbFg4UHItcVB5S1JuTTd6bW53MXIwMjVkeUttd2laVzhZT251eUMwbU0?oc=5",
+          "published_at": "2026-12-10T13:16:18Z"
+        },
+        {
+          "ticker": "0700.HK",
+          "source": "google_news_rss",
+          "title": "Latest Ratings on Hong Kong-Listed Stocks: Tencent Target Price Seen at HK$600, BYD at HK$450 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05MnpyaHVkT0x0MlgtV2plV1RXbjdRTHBjVFUtcUJRMHR5R01QZVotdDc1aXZWcndCMWNmeXkyNTJiMnlfNmdONnFjYmVyVWYwTTJYVzhSZjNuVFN4Y0FIWDNFLVBvOUxDMXBYdE54V1BoeDRKM0E?oc=5",
+          "published_at": "2026-12-14T07:42:18Z"
+        },
+        {
+          "ticker": "0700.HK",
+          "source": "google_news_rss",
+          "title": "Southbound Capital Tracker | Net Buying Near HK$5.1 Billion; Increased Positions in Tencent and MINIMAX, Outflows from Zhipu - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUmRxQjZFaE5STkZWc2dKVnctVWpnel90OFFuZHdjMFp6LXhiX0dVcWVlVXUyRUF0Y0pKSDZkQUpNWXpsNmF4TjNNLU5jWmNSVTBvQ21yRTROb2JfVGZXWFpyMFo5S0hBajV4ZjE3RG5mSkZoeDBaNVFMRnRBaS1MS0loYjZOcnpNUjJyWEtQMENFeFhuMDV0TGM2YWt0SklSTEVn?oc=5",
+          "published_at": "2026-12-11T12:43:44Z"
+        },
+        {
+          "ticker": "0700.HK",
+          "source": "google_news_rss",
+          "title": "How Could Tencent Holdings (SEHK:700) Hy3D 3.6 Reshape Professional 3D Production? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2FSMWFmczdKR29wMnh1S1IyaTA2Y2xBOEgtYWgwQTNoN1VDTFlFbk9XSm9CWXJzZUFxdVhzRmlMSFQyeE5iQ21aRzNoZEI0NDA0elRoWUVWSno5N2o4Q0xUSzRwSlViRVFnckphSDVqbjkzYktIakt1bDBpYVB1VmM5STRiSEplWDFRNU1SMFRJdTlRQ3M3YlhMOA?oc=5",
+          "published_at": "2026-12-10T12:14:59Z"
+        },
+        {
+          "ticker": "0700.HK",
+          "source": "google_news_rss",
+          "title": "Southbound Funds Post Single-Day Net Buy of HK$5.069 Billion; Turnover Shrinks by HK$21.81 Billion as Flows Add to MINIMAX and Tencent, Exit Hua Hong Semiconductor - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HSXBIMHlOSnJmZEdYaGNRb3BKNWFBWTlkZHZjVkx1Y0hqT1RlTXlaSVlsbVQ0X0YxMWFlSlhNcV9TdGZkN2ZlNjdxR053WndWX0k1MzR3UEhIaWxkcUZrbkZ3SzJsR3Q5c09qc0tJTGxJdC1ZSHc?oc=5",
+          "published_at": "2026-12-14T12:35:00Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "9988.HK",
+      "name": "Alibaba Group",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 82.0,
+      "last_bar_date": "2026-12-17",
+      "mentions": 360,
+      "sentiment_score": 0.0628,
+      "direction": "neutral",
+      "bullish": 136,
+      "bearish": 123,
+      "neutral": 101,
+      "position": "flat (signals disagree or neutral)",
+      "support": 81.65,
+      "resistance": 82.2,
+      "prediction": {
+        "base_date": "2026-12-17",
+        "base_close": 82.0,
+        "predicted_next_close": 81.7077,
+        "predicted_return_pct": -0.356,
+        "drift_5d_pct": -0.78,
+        "daily_volatility_pct": 2.142,
+        "sentiment_tilt_pct": 0.034,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "9988.HK",
+          "source": "google_news_rss",
+          "title": "'Buy when there is blood in the streets': Burry picks undervalued Hong Kong stocks - Oninvest",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0lJRWlob3Z1NFdlUHVQeXZwc3MtOHNCSEFUdGxLOXd3eS1mcExXaWVBRWRMT2NJNGg0cVRBeGVSNkdfUWhFUk4xdGI3aGh0WC1OY1lOLVQyTF9wRE9rYzhrSWczUjRKTnFfOUh3OUJSRTJhcVJNRzJ2cWdJdDM4eDRXZ0UybXM5elhNRGx0bm1MZGFPVzBZS2pBX0s3UXpPOGxuaGx0OHRtSUdVcGZ5MQ?oc=5",
+          "published_at": "2026-12-14T11:30:17Z"
+        },
+        {
+          "ticker": "9988.HK",
+          "source": "google_news_rss",
+          "title": "Alibaba Group Amends Compensation Committee Charter on August 19, 2026 - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVl94clM3UHRxY25lR2gtRHE2YWY1NHRHbDlSVVYzN29LTVUxQXNjXzNaaDFKVTVyLWpxVFRKRFJSeEdyRklFb3duX05UYURiLUNNVWpQQ0tNQkxUSUdJVGtjWHZUdVExTnJPS3ItZlZUQ3FxYzdPRU85R19vZER2UnNpNWMwR3RmcnV4ejJ0SmFwWC1sRkFodnQ1bEF1Q0tMQ0tLcGdVTFVxdEY3R0lkbjI3MXZzdEx1T1RUY2R3?oc=5",
+          "published_at": "2026-12-16T18:00:26Z"
+        },
+        {
+          "ticker": "9988.HK",
+          "source": "google_news_rss",
+          "title": "Top Tokenized Stocks by Market Cap - Coingecko",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FTVMzRmtUZG4zWTBSazBqdUJxTTdBcnN6aE90VVlocGNTVmZSaV9RNGtKZU5iTVlnRnUzbGhvaVhEbnN5VGN4RUtySQ?oc=5",
+          "published_at": "2026-12-16T13:10:49Z"
+        },
+        {
+          "ticker": "9988.HK",
+          "source": "google_news_rss",
+          "title": "Hang Seng Index Falls Below 22,000 Mark; HSBC, Standard Chartered Down Nearly 30% in Two Months - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PSDRHZVF3YVV5dG12QUJFZmJhTXZfeHh6XzBrRlFfLTJPRXVRWVhaN3ZnVWpIcGZoNUJ1WnAxVTZnU3VRZk10bWpENkR2VV9SM2xxNVJoSnUzX3AzN0g1SmpIdmcyY3AxRkZOQm5mZ1d1WXZsakE?oc=5",
+          "published_at": "2026-12-16T10:35:00Z"
+        },
+        {
+          "ticker": "9988.HK",
+          "source": "google_news_rss",
+          "title": "Alibaba Group Amends Nominating and Corporate Governance Committee Charter - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU01YaGlDczRhLTExeFFfa0w2dlpoVWJCSmZzZVk2eUp3ZXBUYWFSRC1hd3pQa0N0MGQ4cmdTV1Q1bVBUZHctaTNkbHpadlhIY3hvUmZoZmhOVVM4US1odzdibDZzR3N5TmJmNnNUYmdmX0tqMkRNZHpvRzlqRTlyTWRYTThHdjZiTE1kangzRlMzQzRCd0taSEhYLW5Qd0ViWmswb1BXYzFmS3RycWhqVU5McFF4b0VaeEQwbUhHQlRUMnc4?oc=5",
+          "published_at": "2026-12-16T17:58:59Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "3690.HK",
+      "name": "Meituan",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 68.05,
+      "last_bar_date": "2026-12-17",
+      "mentions": 0,
+      "sentiment_score": null,
+      "direction": "no data",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "position": "flat (insufficient data)",
+      "support": 67.7,
+      "resistance": 68.1,
+      "prediction": {
+        "base_date": "2026-12-17",
+        "base_close": 68.05,
+        "predicted_next_close": 68.0956,
+        "predicted_return_pct": 0.067,
+        "drift_5d_pct": 0.134,
+        "daily_volatility_pct": 3.148,
+        "sentiment_tilt_pct": 0.0,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "3690.HK",
+          "source": "google_news_rss",
+          "title": "'Big Short' investor Michael Burry turns to Hong Kong stocks: JD.com becomes top holding, says Meituan valuation still attractive - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmbXhoUkNPdWxGRzF4M2JKZ0g3aUZ1aHJqd1dqRGxTM3F3UUR3bjVjdWNrU2FMOUhkOFlXZU1kbVpTUkZCT3I2ZmVmMFZ5OVhRZ2hVU2ltUmYwSkxsc3A0a3Y5OEdvakhLMENhNVBhRGtFLWxKSHc?oc=5",
+          "published_at": "2026-12-15T09:05:00Z"
+        },
+        {
+          "ticker": "3690.HK",
+          "source": "google_news_rss",
+          "title": "Meituan (SEHK:3690) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa3UzS1RSS1ZQeXgxRDRpbTZyVEM5cW9RQk5pTmJ0dmdTdmtPNVBKSkdqbWNRd3FnQjRzekR4VEV2OGJsRE9IUzlBOVJ4ZVdDenFHYk9RLVZqTGVNTEszS3NDMGllcGNyNzlEcGtDVHVwSGtsNG4tSmp2R3hEZm5hSGN0Y1lra0k?oc=5",
+          "published_at": "2026-12-08T08:00:00Z"
+        },
+        {
+          "ticker": "3690.HK",
+          "source": "google_news_rss",
+          "title": "Burry Says 'Buy When There's Blood in the Streets' \u2014 His Largest Hong Kong Holding Is Still JD.com, With a Meituan Buy Point of HK$75.66 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jWkFYVF9lTVR6Mlp5RXBlZTNDY3ZtZmFQbEg4TTNseW90UVQxUHBBYWRkOWxkMHRldktnXzdfbUFDXzJrY3BCLVdtdVBtVk9TUXR6TEoxLTZnOHJTZ2dvNllxT3BTWExrMXY1WlJKYTB4eVdtdWc?oc=5",
+          "published_at": "2026-12-16T01:08:00Z"
+        },
+        {
+          "ticker": "3690.HK",
+          "source": "google_news_rss",
+          "title": "Wang Xing Offloads Shares for Eighth Straight Session, Cashing Out HK$828 Million as Li Auto Stake Slips to 20.36% - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4waUVfMWh5YlJDRzlCZ1RXVjMwUkpGUGZmb3ZVZzB4WDFUWExWU1VRNVVRZDg0WjhEendCeHc2SkNRYTR1V21kSnQtWWNVN3R5MmxvcXRnTHZEaWQxYXVtSEQ3VWxDbTVZbVhMZ1ZQWWlmRHNFNlE?oc=5",
+          "published_at": "2026-12-14T08:06:00Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "1299.HK",
+      "name": "AIA Group",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 69.3,
+      "last_bar_date": "2026-12-17",
+      "mentions": 0,
+      "sentiment_score": null,
+      "direction": "no data",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 0,
+      "position": "flat (insufficient data)",
+      "support": 68.6,
+      "resistance": 69.7,
+      "prediction": {
+        "base_date": "2026-12-17",
+        "base_close": 69.3,
+        "predicted_next_close": 68.8187,
+        "predicted_return_pct": -0.695,
+        "drift_5d_pct": -1.389,
+        "daily_volatility_pct": 1.509,
+        "sentiment_tilt_pct": 0.0,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "1299.HK",
+          "source": "google_news_rss",
+          "title": "AIA Group Shares Pull Back; Bank of America Securities Flags Three Pressures but Keeps Buy Rating, HK$95 Target - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fMUc5ZkRSX0RhZ0NFT0txZEhmTjh5T0E1YU5vZ3VaMHMtbmhEUUtQZllKemJwa0hjbmJxcTRxeDd2MWVZbWM4OE5kcjhIT1k2c3Bidm9kcEJ5Yk9tRDJIeW9CdllBVzNHSExwbFJUNkhrVVBkLWc?oc=5",
+          "published_at": "2026-12-14T07:55:00Z"
+        },
+        {
+          "ticker": "1299.HK",
+          "source": "google_news_rss",
+          "title": "AIA appoints new Chief Executive Officer of AIA International Wealth - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYkhBVnAyTEZqelowUmEwRjN2V25UMHBqeWxjWFZhQVYxNEtqQ29HNTFxbFhjWXR1bjlzWU9ReTRvRnlrOHRtd0tFMGUxTDA3ZEdMZ3VpMzlEaVBxRExvSW9LckNRTjgyeGlLQ3A0YmFCQ0U0bTVyU0YwOU5uSjR1ZkxQX0FJeG1YclYtdm9uaVAtS2hxWEtXZ0NseHRlQ0pYbUp2MXlWN0RndnJhanZFQ0QyVmhqT1VqbkhadGV5SUpNeGxYQ0lkdQ?oc=5",
+          "published_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "ticker": "1299.HK",
+          "source": "google_news_rss",
+          "title": "Is Ninety One Group (LSE:N91) Trading Below Fair Value? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2VVRVBuTTFBYW5BMHVrTGhjRkpxeGQtYllVRDhiMTFZYTVCY3lFblBFSWhoZS1nREVhWV9Qb3FKTmx0ck9nWlprSkhEa3ZGd0d1ZGRSX2FRWUEwRGdFdnZyMjNfamJiT1F1TFRYcjJnTHBveDljY0NfNHdQNGRWZ0xGMVVKY1ZOeUxyNi01b1FkYzA?oc=5",
+          "published_at": "2026-12-12T02:09:00Z"
+        },
+        {
+          "ticker": "1299.HK",
+          "source": "google_news_rss",
+          "title": "Is AUB Group (ASX:AUB) Already Priced For Its Capital Returns? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNelVlMThOWWF6LUpUZDFSakY1LTFqMmtsVlY1d3M4UXpNWUlCR09Yb01rUkdnQ191NFM0VFJaM1lhNWpKMnl2RmdIdUM1aUowR0JmS3pzOFJlbzE4bHRrTzBpbVNydF95VlRkSzhQeWpjVm5LMFVHbzM1U2lBa09DeU0xZzFXelMxdlhvSEtpSWRFLWd5?oc=5",
+          "published_at": "2026-12-10T23:23:18Z"
+        },
+        {
+          "ticker": "1299.HK",
+          "source": "google_news_rss",
+          "title": "AIA stock: New wealth unit CEO takes over in January - ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQllPOTE4dmE5UmQzNjdrQjV1RDZMQ2RGN0JydE90MEU0c2pORTJtcjM5WTlDN1JVTmxLdFRDaDlKaUx0OFVrS3RBR0FtQmUwMm1HbE5LckEzek44dmc5eVBnVE9Tc2k3RWJJb09QbFpsWk5HRmV5ejh2TDhHVC1lNzJVbFFOSUhGdzZpN3hNdW9HaTl1Q1hkTDNEZU9EQWUxdjFlWk5VcDFzX2RkdEhEQnFObi0?oc=5",
+          "published_at": "2026-12-12T09:20:45Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "0005.HK",
+      "name": "HSBC Holdings",
+      "exchange": "HKEX",
+      "currency": "HKD",
+      "current_price": 117.2,
+      "last_bar_date": "2026-12-17",
+      "mentions": 3,
+      "sentiment_score": 0.0,
+      "direction": "neutral",
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 3,
+      "position": "flat (signals disagree or neutral)",
+      "support": 115.5,
+      "resistance": 117.5,
+      "prediction": {
+        "base_date": "2026-12-17",
+        "base_close": 117.2,
+        "predicted_next_close": 116.1892,
+        "predicted_return_pct": -0.862,
+        "drift_5d_pct": -1.725,
+        "daily_volatility_pct": 1.36,
+        "sentiment_tilt_pct": 0.0,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "0005.HK",
+          "source": "google_news_rss",
+          "title": "HSBC to Cut $8.5 Billion From Equity in Fair-Value Switch for BoCom Stake - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kcVdaM216RDk4SzNMLXNXVnB2NEhfcW94ejk5LVVFUmg3ZDlIMU5qSVE1d1VoNHZ3R2cyS0N0RW9oYUgwcEhGQTZKWW93TFNBZ3VRMzJ3ZXd0ZDdjYWVtanVEZXlqT0FpUUR2Wm1lMnljNjVRNGc?oc=5",
+          "published_at": "2026-12-16T18:15:00Z"
+        },
+        {
+          "ticker": "0005.HK",
+          "source": "google_news_rss",
+          "title": "HSBC Holdings (HSBA) Share Forecast & Analyst Price Targets - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZdWgxMlNiYlFsZXRieWQxWF8yek55dzJPeFlZX2hWRnFuZG5zNzBZbERTMXMxVzNmbENra3BJRWR1amZCdTFLdkwzVUVXaG0xMzRkekp6Mi1VZ2U4?oc=5",
+          "published_at": "2026-12-14T17:15:00Z"
+        },
+        {
+          "ticker": "0005.HK",
+          "source": "google_news_rss",
+          "title": "HSBC Holdings plc (0005.HK) interactive stock chart - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUUlUUUR5WFpSWEFXNWRFQjNsN3ltWmpNSVE1TnZiZFlsRWp4alNjQ1JieEVWMEkzM21oWkt2d0JoNUVfMURDSEFNSHVXNVIxX2RfTkVTeUoxcHdWNFE?oc=5",
+          "published_at": "2026-12-13T01:51:02Z"
+        },
+        {
+          "ticker": "0005.HK",
+          "source": "google_news_rss",
+          "title": "Hong Kong Stock Exchange and Hong Kong Monetary Authority Launch \"Digital Hong Kong Dollar\" Settlement, Enabling 24-Hour Payment of Derivatives After-Hours Margin - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaUFMZExab3ZOYzdmT3dBcXZOZzFqRlo4VHViamNaa3h0TDhVOUIxOTFZekdybks3UTFDY29kcWRYYVRBMzhrTHFWY0NVd3BNbkVURVNPLTJpVDFwMGMzT3czLWhYNlc3eFU4NVJrV3kyOEZZYWc?oc=5",
+          "published_at": "2026-12-15T10:25:00Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "current_price": 326.57,
+      "last_bar_date": "2026-12-16",
+      "mentions": 360,
+      "sentiment_score": 0.1628,
+      "direction": "bullish",
+      "bullish": 145,
+      "bearish": 80,
+      "neutral": 135,
+      "position": "flat (signals disagree or neutral)",
+      "support": 323.2,
+      "resistance": 328.5,
+      "prediction": {
+        "base_date": "2026-12-16",
+        "base_close": 326.57,
+        "predicted_next_close": 324.2868,
+        "predicted_return_pct": -0.699,
+        "drift_5d_pct": -1.499,
+        "daily_volatility_pct": 1.239,
+        "sentiment_tilt_pct": 0.05,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "AAPL",
+          "source": "google_news_rss",
+          "title": "Is Now a Good Time to Buy Apple (AAPL) Stock? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMV9oR1RKMjc1UFNIZFJHMnBxbFdfM21BbDFMTlh3TGFtRUFZcUxXODJtXzZidWZraXZWbUdJOTc2WmxmRHhUU1NhaFYyWjZwT3VkM0d6STl1TG53Z210ZXJ1VHFJUzJaTm9xVVYwRDJNNlFGWWhUTGE2X1VYMGFwZGFGUWVodEVTcnBkOWZ3?oc=5",
+          "published_at": "2026-12-14T14:15:02Z"
+        },
+        {
+          "ticker": "AAPL",
+          "source": "google_news_rss",
+          "title": "Apple Inc. (AAPL) Stock Price and Data - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5INHR3cW1odm1qQ05LYWh2NUU4Wmd1Y1RLWktsVTlNTnFLR1BsVF9JY3hSekh4VWROa1o5M3pVdEFFRDhCSnp6NEl0bUpQdWlQaUVBYTdHODZYUUpGYzhJdGNxWmkzenRR?oc=5",
+          "published_at": "2026-12-07T15:28:14Z"
+        },
+        {
+          "ticker": "AAPL",
+          "source": "google_news_rss",
+          "title": "Apple looks poised to outperform in 2027, Citi says (AAPL) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkdmMFVrbEYtX3dwVE5Qc05JanFKQWE1ZnpsRXhIWU4takp4cHdjNzIybWpKYkNDV0NsOWlIakN5elBKMWFGektjU0xJVHVxRG56S2ZfLWllV3IzdHc5dEFfemxQbHhreDN6dFNJNWhwVzgweEIzd1Z0dWdJYVFYTk1XeHJKajdqcUh5amQxRTB1Zw?oc=5",
+          "published_at": "2026-12-14T14:15:22Z"
+        },
+        {
+          "ticker": "AAPL",
+          "source": "google_news_rss",
+          "title": "Apple Inc (AAPL) Stock Down 3.1% but Still Overvalued -- GF Score: 93/100 - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHRkUDdsTnVhemxFcllwTmRiTlJHZTY4WTRQNHJWblA1TjNiRm1HVDJack5VVDdGQjFKQTNLeTF2Um1NNnh4QnFPbWk5ODlzdzkzVnF3ZU8zUnJXQ0gwYjNvRWxTMlZzQzFnd205dXJoZXB4TmRTVnRaS1Y4N3RIaTFBaTBOdklmT29vNThOZmRDdDRtTFFwalFzSm5ZX0p3VTdJcHRn?oc=5",
+          "published_at": "2026-12-10T22:31:36Z"
+        },
+        {
+          "ticker": "AAPL",
+          "source": "google_news_rss",
+          "title": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says \u2014 Raises AAPL Price Target - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkdlVpcU93R0dJLWNaZ0JMT1VaVk16S2c4X0NIMFlIS2UtNnJQb0NjME0tRE1Vek93RWhVSEZIZnBBVGk5cEFFeHNWeTBqSmVkTWpJNWpGT21naFhXN1Z0ODl5LUhqWnk3TThVdA?oc=5",
+          "published_at": "2026-12-14T13:16:19Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "current_price": 123.28,
+      "last_bar_date": "2026-12-16",
+      "mentions": 360,
+      "sentiment_score": 0.3507,
+      "direction": "bullish",
+      "bullish": 175,
+      "bearish": 45,
+      "neutral": 140,
+      "position": "flat (signals disagree or neutral)",
+      "support": 119.11,
+      "resistance": 123.57,
+      "prediction": {
+        "base_date": "2026-12-16",
+        "base_close": 123.28,
+        "predicted_next_close": 123.3159,
+        "predicted_return_pct": 0.029,
+        "drift_5d_pct": -1.423,
+        "daily_volatility_pct": 8.45,
+        "sentiment_tilt_pct": 0.741,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "NVDA",
+          "source": "google_news_rss",
+          "title": "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings - InsuranceNewsNet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHM1YU85TjJVdk02cnZyQllLbjZuV2g2R05kaE56YjVVaXRwVGhtZVEwc0dDblYzQnpraTgyWEVkczBWazdQVEZ0ZTRTc2RhMzRkS0xESDhRcVc0d3FQdlZYcWUtNWpDTEhod2RvNUFEbjFfWGNvd3haa3JpQ1RfVUVoVFljcWhWZjNKTlc1M3VIN3JTbnFYS0x5TmstOXVYYzhRN3p6NUhpMUluZXI2bzhpbw?oc=5",
+          "published_at": "2026-12-17T12:16:48Z"
+        },
+        {
+          "ticker": "NVDA",
+          "source": "google_news_rss",
+          "title": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA) - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1BBWnRkQ3J2NmhocXhBVFpkMmlydVBZSDNTNThkY1ZLLUZZVE5YR1ZpQWVIUnd2VGJaRGhoN0VHZ0doU2hvQVJ2RGZFRkVtMHNFdVFsNHNXVWExbnduMHVJQVQ3TW5ncGNwTGVTalQ5SHFNN3hRNFpmZkdVbjNMX2NhYVpZLXNIRjRKZk5BWFZ5dWlIaUswOUJpUGl1QjFmdm03Z1p2MkgyeXhNaFBnUDRQajFmdVNqZnFnMEdrOVY?oc=5",
+          "published_at": "2026-12-14T12:38:32Z"
+        },
+        {
+          "ticker": "NVDA",
+          "source": "google_news_rss",
+          "title": "Here\u2019s How NVIDIA Corporation (NVDA) Outperformed Multiple Contraction - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTRvTjRaSFRYVDVvZGtDbnNUbFhIRlFNQ08zenNJTHd1cFlKQkMxQ2VYbTZKQlVYakVRRmpBV0tIMGh3b25SVXZlSjhOU0FEbDdpMkkySUhRdnFoWGU1YmttdmNjQWdKd3JiQTFyNGxDMUtBcDdFOVMyRDl0cnM0ck1EM3BFc2laMENTTDd3VjY4OVIwaUVQNDNHVDNRLWJtSm9wT1JnbDNUM0pyR1JN?oc=5",
+          "published_at": "2026-12-14T16:17:54Z"
+        },
+        {
+          "ticker": "NVDA",
+          "source": "google_news_rss",
+          "title": "Nvidia: The Market Is Pricing In A Disaster (NASDAQ:NVDA) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVW9VSlZPRUhSZTVaR1Y4UGU4SFBZSEpYWm9ncjNEc0ZpejNKeWFKcDQ2VnVRTVBCWGdPaDcyVGpTenNibHRwYmkwazlmTmpaZlpBV3VhY3ZHUER6ekdfeU4xQ08wUmVvTGRFUnNtTnhwdDRjWXJaQkMySEF4dHRrUDc0X2Fhc3dPRHE0?oc=5",
+          "published_at": "2026-12-14T17:00:51Z"
+        },
+        {
+          "ticker": "NVDA",
+          "source": "google_news_rss",
+          "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+          "published_at": "2026-12-11T06:07:02Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "current_price": 363.56,
+      "last_bar_date": "2026-12-16",
+      "mentions": 360,
+      "sentiment_score": 0.2221,
+      "direction": "bullish",
+      "bullish": 141,
+      "bearish": 62,
+      "neutral": 157,
+      "position": "long (paper)",
+      "support": 358.93,
+      "resistance": 366.54,
+      "prediction": {
+        "base_date": "2026-12-16",
+        "base_close": 363.56,
+        "predicted_next_close": 365.9732,
+        "predicted_return_pct": 0.664,
+        "drift_5d_pct": 0.832,
+        "daily_volatility_pct": 4.458,
+        "sentiment_tilt_pct": 0.248,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "TSLA",
+          "source": "google_news_rss",
+          "title": "TSLA Stock Quote Price and Forecast - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qejEtbzhHOHJnMXJRWUVEbUxyUFF0RnJuNEtEN0U4Mk4wTlIycHNTejNyYTJYQlRDMFRCMllMcGJtNV81S0RNME9IZFBSZkRJ?oc=5",
+          "published_at": "2026-12-14T18:59:01Z"
+        },
+        {
+          "ticker": "TSLA",
+          "source": "google_news_rss",
+          "title": "Tesla Inc (TSLA-Q) Stock Price and News - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hdWNvdDA2bXJUbVV2Z2hRR1I0WENYc25ubEtKYnVGNFRCejI0Q1hfQjRuS0xTSU11bDNNVll5cDVudnd0MWN0bE9aNGtyUzZtRDZ6QTVSNWdnTnRIdHphbC1nQjUzSnVTRGQ0S0lNcHJjdw?oc=5",
+          "published_at": "2026-12-15T15:59:41Z"
+        },
+        {
+          "ticker": "TSLA",
+          "source": "google_news_rss",
+          "title": "Investors Heavily Search Tesla, Inc. (TSLA): Here is What You Need to Know - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWU9JNlVsNDhhbmhqT0U2U2hHNTZMZnVnM1QzNkVFLUFKcnR4U1BmaTdsaVdNc3RZMzVJOFdaaFBfNkU5dno4SmlXekdrNGlEQUQyU3pVLWNOczBZMUxPMGxaNDdPTEE5TUZ2QkRBVWR0ay15eENnbm5mSXJqUWI0WDBQR2huNThJdjR2X0FxaDN2ZVJpbGxLRDgxZHJ3UTcz?oc=5",
+          "published_at": "2026-12-11T13:00:04Z"
+        },
+        {
+          "ticker": "TSLA",
+          "source": "google_news_rss",
+          "title": "SA Asks: What should Tesla investors be watching for near term? (TSLA:NASDAQ) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjh2RWFpZlJCdEczYjRYNUdWTldNbHlEOGNXZExIN1IzV3gyZ3dGc08wNVFmaXAtbUVxVld1RFQ5THBobGQxUlV5ampkLWpUaTdIZVJpS1ZaTnJndFhEUTFjWU0zOU5pS2ZFYUNCUThwRy1NMzRlcFFlaVJaeDB2TTRkYUdmQ1FETlJtQ2RYaTg2a2lxcnZaajVnYlVEYkc3?oc=5",
+          "published_at": "2026-12-12T19:48:43Z"
+        },
+        {
+          "ticker": "TSLA",
+          "source": "google_news_rss",
+          "title": "Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMVpUVG1sZWU2WmhVbUl2TVNNSHFjUzV1ZTVtalRIX2d5SzE2TTZ1eDdhQWpSeEduekJMTWV3RExsQUxPOVlBQ0NpS0ZWRlk4aHBCNEZDZy05d184NjFfNDRHTkNMWWZJQ0NHRjZoSXJNNkgwVG5od2tnUUxfY3UzVm9JOVliQ04weEtMRUxUMTQ5R2pNYXQxMU5BVWRUX1NVbkJ6WDQwcXNEQjlfcGRLVlZHZVlDRldUT2V5MUlfcVNlRFRjRGc?oc=5",
+          "published_at": "2026-12-14T12:32:00Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "current_price": 422.29,
+      "last_bar_date": "2026-12-16",
+      "mentions": 360,
+      "sentiment_score": 0.182,
+      "direction": "bullish",
+      "bullish": 135,
+      "bearish": 74,
+      "neutral": 151,
+      "position": "flat (signals disagree or neutral)",
+      "support": 421.42,
+      "resistance": 426.3,
+      "prediction": {
+        "base_date": "2026-12-16",
+        "base_close": 422.29,
+        "predicted_next_close": 419.3106,
+        "predicted_return_pct": -0.706,
+        "drift_5d_pct": -1.596,
+        "daily_volatility_pct": 2.038,
+        "sentiment_tilt_pct": 0.093,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "MSFT",
+          "source": "google_news_rss",
+          "title": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHFVaS02ZWlyZWt1dTdldzdXSl9oeW1EY283NTVPWWlyMXgtdXM5MFpyclAzcjZkRlNUY0RfeFBKdTgtNS1TcFI4blpYSU5kMDNReE5yY0Myak9vVWVjQ1FGN3RCRTFqcjlKaWtJUE94TXNDZnE1LUozQjJPRGg5WF91cXdoaHpWQUtvTUVpMktZMHZpaHU4cg?oc=5",
+          "published_at": "2026-12-15T21:45:02Z"
+        },
+        {
+          "ticker": "MSFT",
+          "source": "google_news_rss",
+          "title": "Microsoft: 18x Earnings Is Absurd (NASDAQ:MSFT) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DUkk0SUMwX0NOaGJ0T1FvUTdtcm9fTXRxV1d5bVdNQW9mSWpVNU4tekswVHFoY255c1ltbi1WdGRPZkdoUmNwbGJyN01EbkdtYzI4czFPUVpVaThyQklZbWgzQnc4X0VpeWVNY0NnV3p4SHZScDRuU1RkNTRwQQ?oc=5",
+          "published_at": "2026-12-14T12:28:39Z"
+        },
+        {
+          "ticker": "MSFT",
+          "source": "google_news_rss",
+          "title": "Microsoft Stock Rises: What's Happening? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1E1TmhheWszZVVRb0xTMjF4NEpycG9SVHJQVmxvZHplMXhkUXQ4NTZ0bkFhV1ZESWNfaldOMmNmaDNXYnotRmJRVHUtZ01Zc09BZHZQMDJpVl9JU05IaUJOcTZ2MFdhd1ZPSjhzVGhJMzVJOEZDdHlMb3B3UGw1S2ZiUm9yVXN2YzRiOUdOLTgyZW5kY05vX1VGeTFjcTA?oc=5",
+          "published_at": "2026-12-15T15:33:12Z"
+        },
+        {
+          "ticker": "MSFT",
+          "source": "google_news_rss",
+          "title": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQThTTkJkSGtSVWtSc1N2R09CTzA4RWdNQkxNTllWMEdIejF1dG1QY3BQRGNzOGtYbnRSSlVSNS1WYWZxX2JyVzNPMGN6ZEV2VEFBdlcydmdzWEJRZUhySlk5Nm8xSnlBZElZVG9UQmFFZGc3QzhWYjJnLU5fdGdmNU9HOWVnUDJnT3luWDRnUl9yUlktTkJJa2xMRHVKYm53QXY0?oc=5",
+          "published_at": "2026-12-15T11:43:08Z"
+        },
+        {
+          "ticker": "MSFT",
+          "source": "google_news_rss",
+          "title": "Should You Buy, Sell or Hold Microsoft Stock at a P/E of 20.27X? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONWQ4Ti0xQkxEUEJIMzJkR290dTBxcU1OMGpKZElBNGtRVjNmMmtIUFFyUlFGV2RUZDR4cGRHeS1lcmYtRmVPYXpYa1NVNTFNMnlKNE1Nd3lFWXR2NmpaZjdUZl82OThhYlpQaDdQcW9vOUN6eXprYUpsODdpQU43UjRuMk5UTWRvejFXZm93YjlFZGFYVzJfYkFEZXluWEJvWC0zV1B6MGxQbjZON2Y0NkJ5Vm1Zd2ctYlE?oc=5",
+          "published_at": "2026-12-14T14:29:00Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "current_price": 250.29,
+      "last_bar_date": "2026-12-16",
+      "mentions": 360,
+      "sentiment_score": 0.2031,
+      "direction": "bullish",
+      "bullish": 160,
+      "bearish": 80,
+      "neutral": 120,
+      "position": "flat (signals disagree or neutral)",
+      "support": 249.19,
+      "resistance": 251.8,
+      "prediction": {
+        "base_date": "2026-12-16",
+        "base_close": 250.29,
+        "predicted_next_close": 249.8854,
+        "predicted_return_pct": -0.162,
+        "drift_5d_pct": -0.561,
+        "daily_volatility_pct": 2.338,
+        "sentiment_tilt_pct": 0.119,
+        "method": "0.5*5d drift + sentiment*vol*0.25, clipped to +/-2vol"
+      },
+      "prediction_check": {
+        "status": "pending",
+        "note": "n+1 session has not printed yet; re-run `python main.py --check outputs/predictions.json` after the next close."
+      },
+      "news": [
+        {
+          "ticker": "AMZN",
+          "source": "google_news_rss",
+          "title": "Amazon.com, Inc. $AMZN Stock Bought by BNP Paribas - InsuranceNewsNet",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmNnX2s3aHkzOWt0S1poV3ExdG01aUFGdTVFdXNRdUV6NlJxZkl1aTA5MGo2V1BraUtySl9YZHdzOHJwUTlWSzRkNGFNbzdHbzF1MjJLYkhwbTgyaFlGNkgwaWJodzE0aFFoUHU5LTdhOUVBbUdzeXZKRzVhV0ljUzF0a2hTS21lMDdBejN3?oc=5",
+          "published_at": "2026-12-14T23:23:32Z"
+        },
+        {
+          "ticker": "AMZN",
+          "source": "google_news_rss",
+          "title": "Amazon: If I Could Own Only One Stock For 10 Years (NASDAQ:AMZN) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVVEVmtseXZQTHNFajdoZk5QZFFKeGpqY0gyeFdKSGxJRl9WcWZtRzdQQWY4ZDI5YWU1OFZZVHdwTTBTRHdfU1J5dXpJd1BWdWY5elFLc2VnS0R5YW5iaGVFVFZXbU9kcWRlVkdYcDJHdm9tX3hNbUw1dVZIeUNGU21jeUwwR0prcElzT24zRVdOZkYt?oc=5",
+          "published_at": "2026-12-11T13:30:57Z"
+        },
+        {
+          "ticker": "AMZN",
+          "source": "google_news_rss",
+          "title": "Amazon Stock Slides: What's Going On? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMThveTZwZ3pGWnBod01FdF9qQ0gxajBiWmc0bGRoRTlwSU9udkN3R20yTEhWem9DaDVobERPWmFVMU9wM29ZMk9waFlSUW5ndHNRd09JQmF5VUxqV2N2VDRST0dvbHBEMTd3aDZpTC1UQm90SHFvaUJzS2Q4SlhSSmd0eUczRFZsWnpucGpLY0xXZkhCVnB1TFlEWQ?oc=5",
+          "published_at": "2026-12-16T19:04:08Z"
+        },
+        {
+          "ticker": "AMZN",
+          "source": "google_news_rss",
+          "title": "Here is Why TD Cowen Raised Amazon Stock Price Target for 12 Months - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3o3TlJObG5hcmYxLTlZa0hhcm8tSDNIQzlBeEoxNi1RU1V3bkwyQU0xUGpMZUJpd0FiY2dhTnFIMElmczgyV0xTTzItNzBJMWNYUXoyeC13b0dpdGc5Q1R3R1IyWnV6NkNwSENKZHZZNU9OZWhydTJzNlFQZldnUXNMUHVsRjJ6dWw0U3RHX0xXeUp1ckNpRFdabzNQd3BmU0hZeF84TkdWcDlNamNrbks2WVo5QWQ0WnB5cExmQ0l2TXEwb0E?oc=5",
+          "published_at": "2026-12-08T05:19:00Z"
+        },
+        {
+          "ticker": "AMZN",
+          "source": "google_news_rss",
+          "title": "AWS and Advertising Expansion Drive Amazon\u2019s (AMZN) Long-Term Growth Thesis - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSDFuVXV0OVpuN0h6c2x2LVcxQVNCN3V3N01hUGdWaHhnWmVaRFlhd19ZQkNTdjBaaHNyS19JRzJ4Mm9OWXZpczZabnBtMzlKa3hXa1dzRTB6VWVnWjV4WUJSYWZMRkE3LWlkNVE4Nk1WVmNNY3Vub1ZwZll6SWRWYkFJcklFd2VGampOSFcxZ0hXQVp5TGhZT3ludDQzYVAxODJqTWVn?oc=5",
+          "published_at": "2026-12-11T18:08:05Z"
+        }
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss"
+    }
+  ]
+}

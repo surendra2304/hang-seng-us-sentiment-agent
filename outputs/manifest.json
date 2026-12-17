@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-17T14:24:53Z",
+  "assets": [
+    {
+      "ticker": "0700.HK",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 8,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "9988.HK",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "3690.HK",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 0,
+      "news_collected": 4,
+      "price_bars": 64
+    },
+    {
+      "ticker": "1299.HK",
+      "errors": [
+        "no StockTwits symbol for this listing"
+      ],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 0,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "0005.HK",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 3,
+      "news_collected": 4,
+      "price_bars": 64
+    },
+    {
+      "ticker": "AAPL",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "NVDA",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "TSLA",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "MSFT",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    },
+    {
+      "ticker": "AMZN",
+      "errors": [],
+      "social_route": "stocktwits",
+      "news_route": "google_news_rss",
+      "posts_collected": 360,
+      "news_collected": 5,
+      "price_bars": 64
+    }
+  ]
+}
